@@ -1,0 +1,60 @@
+{
+  "id": "gen-1777536291-uwSPWlPa5oDILnRC3QTo",
+  "object": "chat.completion",
+  "created": 1777536291,
+  "model": "z-ai/glm-5v-turbo-20260401",
+  "provider": "Z.AI",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": null,
+      "native_finish_reason": null,
+      "error": {
+        "code": 502,
+        "message": "Network connection lost.",
+        "metadata": {
+          "error_type": "provider_unavailable"
+        }
+      },
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": "The user wants me to complete a task on a smartphone. Let me analyze the current state and the task requirements.\n\nTask: \u8fdb\u5165\u5217\u8868\u4e2d\u7b2c\u4e00\u4e2a\u5546\u54c1\uff0c\u4e0b\u6ed1\u81f3\u80fd\u770b\u5230\u8bc4\u4ef7\uff0c\u518d\u5206\u4eab\u8be5\u5546\u54c1\u5230\u5fae\u4fe1\u597d\u53cb\n(Enter the first product in the list, scroll down to see reviews, then share the product to WeChat friends)\n\nPast actions: \u70b9\u51fb\u4e86\u5546\u54c1\u5217\u8868\u4e2d\u7684\u7b2c\u4e00\u4e2a\u5546\u54c1\u9879\uff0c\u51c6\u5907\u8fdb\u5165\u5546\u54c1\u8be6\u60c5\u9875\u9762\n(Clicked on the first product item in the product list, preparing to enter the product detail page)\n\nCurrent observation:\nI can see a product list page showing several products. The first product appears to be \"\u5feb\u9c7c\u3010\u6781\u7b80\u7eaf\u8272\u3011\u4eb2\u80a4\u7eaf\u68c9\u5782\u5760\u9614\u817f\u9ad8\u8170\u663e\u7626\u7f8e\u5f0f\u76f4\u7b52\u725b\u4ed4\u88e4\u7537\" (Kuaiyu [Minimalist Solid Color] Skin-friendly Pure Cotton Drape Wide-leg High-waist Slimming American Straight-leg Jeans for Men) with a price of \u00a589.\n\nLooking at the screen, I can see multiple products listed. The first product is at the top. According to the past action summary, I've already clicked on the first product item. But looking at the current screenshot, it seems I'm still on the list page, not yet in the product detail page.\n\nWait, let me look more carefully. The screen shows a search results/listing page with products. If I already clicked on the first product, I should be in the detail page now. But this looks like I'm still on the listing page.\n\nActually, looking at the image again, this is indeed a",
+        "reasoning_details": [
+          {
+            "type": "reasoning.text",
+            "text": "The user wants me to complete a task on a smartphone. Let me analyze the current state and the task requirements.\n\nTask: \u8fdb\u5165\u5217\u8868\u4e2d\u7b2c\u4e00\u4e2a\u5546\u54c1\uff0c\u4e0b\u6ed1\u81f3\u80fd\u770b\u5230\u8bc4\u4ef7\uff0c\u518d\u5206\u4eab\u8be5\u5546\u54c1\u5230\u5fae\u4fe1\u597d\u53cb\n(Enter the first product in the list, scroll down to see reviews, then share the product to WeChat friends)\n\nPast actions: \u70b9\u51fb\u4e86\u5546\u54c1\u5217\u8868\u4e2d\u7684\u7b2c\u4e00\u4e2a\u5546\u54c1\u9879\uff0c\u51c6\u5907\u8fdb\u5165\u5546\u54c1\u8be6\u60c5\u9875\u9762\n(Clicked on the first product item in the product list, preparing to enter the product detail page)\n\nCurrent observation:\nI can see a product list page showing several products. The first product appears to be \"\u5feb\u9c7c\u3010\u6781\u7b80\u7eaf\u8272\u3011\u4eb2\u80a4\u7eaf\u68c9\u5782\u5760\u9614\u817f\u9ad8\u8170\u663e\u7626\u7f8e\u5f0f\u76f4\u7b52\u725b\u4ed4\u88e4\u7537\" (Kuaiyu [Minimalist Solid Color] Skin-friendly Pure Cotton Drape Wide-leg High-waist Slimming American Straight-leg Jeans for Men) with a price of \u00a589.\n\nLooking at the screen, I can see multiple products listed. The first product is at the top. According to the past action summary, I've already clicked on the first product item. But looking at the current screenshot, it seems I'm still on the list page, not yet in the product detail page.\n\nWait, let me look more carefully. The screen shows a search results/listing page with products. If I already clicked on the first product, I should be in the detail page now. But this looks like I'm still on the listing page.\n\nActually, looking at the image again, this is indeed a",
+            "format": "unknown",
+            "index": 0
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2385,
+    "completion_tokens": 393,
+    "total_tokens": 2778,
+    "cost": 0.004434,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.004434,
+      "upstream_inference_prompt_cost": 0.002862,
+      "upstream_inference_completions_cost": 0.001572
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 393,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

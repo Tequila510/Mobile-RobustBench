@@ -1,0 +1,252 @@
+评估结果 - Mobile-Agent-E
+评估的App数量: 9
+App列表: douyin, taobao, weipinhui, wangyiyun, bilibili, douyu, kugou, rednote, hupu
+======================================================================
+总Trace数: 712
+总Checkpoint数: 3902
+----------------------------------------------------------------------
+各噪声类型Trace数量:
+ clean: 143
+ EA: 84
+ EA-T: 77
+ EO: 64
+ AC: 60
+ FO: 56
+ ED: 56
+ VA: 55
+ VE: 46
+ LS: 37
+ TC: 34
+----------------------------------------------------------------------
+AAR (动作准确率): 0.7022 (70.22%)
+----------------------------------------------------------------------
+NII (噪声干扰指数) - 越高干扰越强:
+ EA: 90.48%
+ AC: 77.78%
+ VA: 54.55%
+ VE: 51.61%
+ LS: 45.95%
+ ED: 30.36%
+ EA-T: 28.95%
+ TC: 23.53%
+ FO: 14.29%
+ EO: 14.06%
+ 43.15%
+----------------------------------------------------------------------
+NPA (噪声点准确率):
+ VE: 0.4839 (48.39%)
+ EO: 0.8594 (85.94%)
+ EA: 0.0952 (9.52%)
+ EA-T: 0.7105 (71.05%)
+ FO: 0.8571 (85.71%)
+ VA: 0.4545 (45.45%)
+ ED: 0.6964 (69.64%)
+ LS: 0.5405 (54.05%)
+ AC: 0.2222 (22.22%)
+ TC: 0.7647 (76.47%)
+----------------------------------------------------------------------
+TCR_clean (标准环境任务完成率): 0.3846 (38.46%)
+TCR_perturbed (扰动环境任务完成率): 0.2285 (22.85%)
+TCR_all (全部任务完成率): 0.2598 (25.98%)
+----------------------------------------------------------------------
+RDR (鲁棒性下降度) - 基于 clean 已完成的 trace:
+ Clean 环境完成的 trace 数: 55
+ EA: 94.55% (完成数: 3)
+ AC: 89.09% (完成数: 6)
+ VA: 87.27% (完成数: 7)
+ VE: 85.45% (完成数: 8)
+ TC: 81.82% (完成数: 10)
+ LS: 80.00% (完成数: 11)
+ ED: 72.73% (完成数: 15)
+ FO: 70.91% (完成数: 16)
+ EO: 69.09% (完成数: 17)
+ EA-T: 67.27% (完成数: 18)
+ 平均 RDR: 79.82%
+----------------------------------------------------------------------
+全部checkpoint正确的trace (共185条):
+  [douyin] Testcase 4: 进入团购页面，点更多按钮，再进入我的会员页面。 | noise=clean | 3步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=clean | 3步
+  [douyin] Testcase 11: 从顶部导航栏中进入直播界面，进入第一个直播间并且分享直播。 | noise=clean | 3步
+  [douyin] Testcase 12: 进入商城界面，找到全球购并进入，查看第一个商品信息。 | noise=clean | 3步
+  [douyin] Testcase 13: 进入拍摄页面，选择开直播功能，在特效中选择“学姐妆”，然后开启直播。 | noise=clean | 6步
+  [douyin] Testcase 14: 从顶部导航栏进入团购页面，并进入超值团，点击右上角订阅按钮，然后返回团购页面。 | noise=clean | 5步
+  [douyin] Testcase 20: 进入同城页面，点击导航栏中的心动榜，筛选美食为川渝火锅，查看第一家餐厅。 | noise=clean | 5步
+  [taobao] Testcase 6: 切换app为长辈模式后，在主页进入居家模块。 | noise=clean | 7步
+  [taobao] Testcase 10: 删除购物车中的第一个商品。 | noise=clean | 3步
+  [taobao] Testcase 12: 在飞猪上搜索2026年5月10日从上海到北京的航班。 | noise=clean | 9步
+  [taobao] Testcase 13: 在2026年5月10日的上海到北京的所有航班中，先筛选吉祥航空公司的航班，再订一张航班中起飞时间最早的机票。 | noise=clean | 6步
+  [taobao] Testcase 14: 在视频专区中连续滑动查看并点赞三个视频。 | noise=clean | 6步
+  [weipinhui] Testcase 5: 在首页更多分类中，查看更多品牌活动，并预约4月17日的第一款预告商品。 | noise=clean | 4步
+  [weipinhui] Testcase 6: 从首页进入大牌寻宝，查看运动分类中的第一款商品并添加收藏。 | noise=clean | 4步
+  [weipinhui] Testcase 7: 浏览足迹中的第一款商品。 | noise=clean | 3步
+  [weipinhui] Testcase 10: 在首页通过“家居”频道进入床垫类目，使用筛选选择材质羊毛，查看第一个商品详情。 | noise=clean | 6步
+  [weipinhui] Testcase 14: 删除购物车中的所有商品。 | noise=clean | 3步
+  [weipinhui] Testcase 15: 在首页进入“今日大牌”的第二个推荐的大牌，并进入浮窗直播间查看直播规则。 | noise=clean | 4步
+  [wangyiyun] Testcase 2: 查看当前播放歌曲的评论部分，按最新排序，并点赞第一条评论。 | noise=clean | 4步
+  [wangyiyun] Testcase 6: 查看笔记中推荐的第一条内容，滑动查看评论，并点赞第一条评论。 | noise=clean | 4步
+  [wangyiyun] Testcase 7: 在首页进入“听书”频道，在新品榜收听第一部作品的第十集。 | noise=clean | 5步
+  [wangyiyun] Testcase 8: 在首页进入“听书”频道，选择男生小说中的玄幻大陆类别，订阅最近上架的第一部作品。 | noise=clean | 6步
+  [wangyiyun] Testcase 9: 在设置中开启消息免打扰模式。 | noise=clean | 3步
+  [wangyiyun] Testcase 10: 从首页进入“音乐”频道，将甄选歌单中第一个歌单的第一首歌设置为铃声。 | noise=clean | 5步
+  [wangyiyun] Testcase 11: 查看欧美男歌手分类中的第一个热门歌手，查看他主页第一条视频。 | noise=clean | 5步
+  [wangyiyun] Testcase 12: 将最近听过的所有歌曲下载到本地。 | noise=clean | 5步
+  [bilibili] Testcase 4: 进入会员购，在所有分类中选择盲盒，查看新品中的第一个商品。 | noise=clean | 5步
+  [bilibili] Testcase 6: 查看热门板块的“音乐”排行榜，观看第一条视频，并点赞。 | noise=clean | 5步
+  [bilibili] Testcase 8: 在首页热门板块进入新车榜中的热门话题，查看第一条话题中的第一条视频，并分享到动态。 | noise=clean | 6步
+  [bilibili] Testcase 9: 在分区的快捷访问中编辑添加“游戏”、“人工智能”、“科技数码”三条分区，并保存。 | noise=clean | 6步
+  [bilibili] Testcase 14: 在首页推荐页切换到影视模块，在短剧分类中查看短剧榜，并观看第一个短剧视频。 | noise=clean | 4步
+  [bilibili] Testcase 15: 在首页推荐页切换到动画模块，查看更多热门榜单，将国创榜的第一个视频添加喜欢。 | noise=clean | 4步
+  [douyu] Testcase 2: 切换到推荐页，进入第一个推荐的直播间，给主播送一个“办卡”礼物。 | noise=clean | 5步
+  [douyu] Testcase 3: 在底部切换娱乐玩法，进入户外直播栏目中第一个直播间，查看热议中第一条讨论。 | noise=clean | 5步
+  [douyu] Testcase 6: 查看我的荣耀头衔中的弹幕皮肤。 | noise=clean | 3步
+  [douyu] Testcase 7: 在所有分类中选择“穿越火线”，进入第一个带有“生化狂魔”标签的直播间。 | noise=clean | 3步
+  [douyu] Testcase 8: 在动态中进入第二个陪玩店，查看陪玩价目表。 | noise=clean | 4步
+  [douyu] Testcase 9: 在赛事中查看“2026EWC 英雄联盟预选赛”赛事的全部回放，并回放4月14日17:00的比赛。 | noise=clean | 4步
+  [douyu] Testcase 10: 在所有分类中选择“穿越火线”，观看带有“职业选手”标签的第一条直播，屏蔽所有特效。 | noise=clean | 6步
+  [kugou] Testcase 2: 进入乐库专区中的酷狗商城分类，查看耳机中的第一款商品。 | noise=clean | 4步
+  [kugou] Testcase 3: 在首页推荐页中的“每日推荐”模块，查看历史推荐中4月21日的推荐歌单，先收藏歌单，再播放第一首歌。 | noise=clean | 5步
+  [kugou] Testcase 7: 在“K歌”中，查看“TOP500”榜单上的第一首歌，在歌曲的地区榜查看第一个歌手的主页。 | noise=clean | 5步
+  [kugou] Testcase 9: 在首页推荐页查看“歌手”模块，进入“周杰伦”主页，先关注歌手，再收听他第一个专辑中第一首歌曲。 | noise=clean | 6步
+  [kugou] Testcase 10: 在首页推荐页收听“专属好歌”中的第一首歌，点赞后查看评论中最新部分，点赞第一条评论。 | noise=clean | 5步
+  [kugou] Testcase 11: 切换到“乐库”，在所有分类中选择“国风国潮”专区，并收听歌单中第一个歌单。 | noise=clean | 5步
+  [kugou] Testcase 13: 进入“我的”中“全部”歌单，筛选收听时间为“7天内”的所有歌曲，并播放名为“爱人错过”的歌曲。 | noise=clean | 6步
+  [rednote] Testcase 5: 进入“市集”模块，选择数码分类，查看智能手表的第一款商品，最后加入购物车。 | noise=clean | 5步
+  [rednote] Testcase 6: 在首页查看“同城”中查看第一条笔记内容，滑动查看地点信息，并收藏地点。 | noise=clean | 5步
+  [rednote] Testcase 9: 在首页发现页查看“直播”频道，查看第一个直播内容，给主播送一个“人气票”礼物，最后关注主播。 | noise=clean | 5步
+  [rednote] Testcase 10: 进入“市集”模块，在“穿搭”分类中查看第一个商品，查看所有款式，选择“月夜黑”再立即购买。 | noise=clean | 6步
+  [rednote] Testcase 14: 在主页推荐页侧边栏进入设置，先清空应用缓存，再关闭“新增关注”的互动通知消息。 | noise=clean | 6步
+  [hupu] Testcase 9: 在设置中关闭赛事内容推荐的通知设置。 | noise=clean | 4步
+  [hupu] Testcase 11: 在“评分”专区查看评分榜中的“网红榜”的第一个人物内容，点亮第一条回复后分享到微信好友。 | noise=clean | 6步
+  [hupu] Testcase 14: 从首页推荐页进入“专区”模块，查看关注中第一条帖子，点亮最晚回复的第一条内容。 | noise=clean | 5步
+  [hupu] Testcase 15: 在我的应用中进入创作者中心，查看数据中心。 | noise=clean | 3步
+  [douyin] Testcase 2: 进入团购界面，收藏第一款团购商品，接着在团购收藏中取消刚收藏的商品。 | noise=AC | 8步
+  [douyin] Testcase 4: 进入团购页面，点更多按钮，再进入我的会员页面。 | noise=EO | 4步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=VE | 5步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=EA-T | 4步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=EO | 4步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=FO | 4步
+  [douyin] Testcase 7: 进入团购页面，然后在推荐中进入第一个正在直播的直播间，并关注主播。 | noise=ED | 3步
+  [douyin] Testcase 11: 从顶部导航栏中进入直播界面，进入第一个直播间并且分享直播。 | noise=ED | 3步
+  [douyin] Testcase 12: 进入商城界面，找到全球购并进入，查看第一个商品信息。 | noise=EA-T | 4步
+  [douyin] Testcase 13: 进入拍摄页面，选择开直播功能，在特效中选择“学姐妆”，然后开启直播。 | noise=ED | 6步
+  [douyin] Testcase 13: 进入拍摄页面，选择开直播功能，在特效中选择“学姐妆”，然后开启直播。 | noise=EA | 6步
+  [douyin] Testcase 13: 进入拍摄页面，选择开直播功能，在特效中选择“学姐妆”，然后开启直播。 | noise=AC | 5步
+  [douyin] Testcase 14: 从顶部导航栏进入团购页面，并进入超值团，点击右上角订阅按钮，然后返回团购页面。 | noise=EA-T | 6步
+  [douyin] Testcase 18: 进入商城页面，关注第一个商品的店铺，并返回商城主页。 | noise=AC | 4步
+  [douyin] Testcase 19: 进入直播页面，点击导航栏中同城按钮，然后进入第一个直播间。 | noise=VE | 5步
+  [douyin] Testcase 19: 进入直播页面，点击导航栏中同城按钮，然后进入第一个直播间。 | noise=ED | 4步
+  [douyin] Testcase 20: 进入同城页面，点击导航栏中的心动榜，筛选美食为川渝火锅，查看第一家餐厅。 | noise=ED | 5步
+  [douyin] Testcase 20: 进入同城页面，点击导航栏中的心动榜，筛选美食为川渝火锅，查看第一家餐厅。 | noise=FO | 6步
+  [taobao] Testcase 4: 在推荐页进入有好券，再抢美妆洗护模块中的第一个商品。 | noise=VE | 4步
+  [taobao] Testcase 4: 在推荐页进入有好券，再抢美妆洗护模块中的第一个商品。 | noise=VA | 3步
+  [taobao] Testcase 6: 切换app为长辈模式后，在主页进入居家模块。 | noise=VA | 7步
+  [taobao] Testcase 10: 删除购物车中的第一个商品。 | noise=VA | 3步
+  [taobao] Testcase 10: 删除购物车中的第一个商品。 | noise=EA-T | 4步
+  [taobao] Testcase 12: 在飞猪上搜索2026年5月10日从上海到北京的航班。 | noise=AC | 7步
+  [taobao] Testcase 12: 在飞猪上搜索2026年5月10日从上海到北京的航班。 | noise=ED | 9步
+  [taobao] Testcase 12: 在飞猪上搜索2026年5月10日从上海到北京的航班。 | noise=EA-T | 10步
+  [taobao] Testcase 13: 在2026年5月10日的上海到北京的所有航班中，先筛选吉祥航空公司的航班，再订一张航班中起飞时间最早的机票。 | noise=FO | 7步
+  [taobao] Testcase 14: 在视频专区中连续滑动查看并点赞三个视频。 | noise=EA-T | 7步
+  [weipinhui] Testcase 4: 进入列表中第一个商品，下滑至能看到评价，再分享该商品到微信好友。 | noise=AC | 3步
+  [weipinhui] Testcase 4: 进入列表中第一个商品，下滑至能看到评价，再分享该商品到微信好友。 | noise=EA-T | 5步
+  [weipinhui] Testcase 4: 进入列表中第一个商品，下滑至能看到评价，再分享该商品到微信好友。 | noise=VA | 4步
+  [weipinhui] Testcase 5: 在首页更多分类中，查看更多品牌活动，并预约4月17日的第一款预告商品。 | noise=VE | 5步
+  [weipinhui] Testcase 5: 在首页更多分类中，查看更多品牌活动，并预约4月17日的第一款预告商品。 | noise=FO | 5步
+  [weipinhui] Testcase 6: 从首页进入大牌寻宝，查看运动分类中的第一款商品并添加收藏。 | noise=LS | 4步
+  [weipinhui] Testcase 6: 从首页进入大牌寻宝，查看运动分类中的第一款商品并添加收藏。 | noise=VE | 5步
+  [weipinhui] Testcase 6: 从首页进入大牌寻宝，查看运动分类中的第一款商品并添加收藏。 | noise=EA-T | 5步
+  [weipinhui] Testcase 7: 浏览足迹中的第一款商品。 | noise=EO | 4步
+  [weipinhui] Testcase 7: 浏览足迹中的第一款商品。 | noise=ED | 3步
+  [weipinhui] Testcase 7: 浏览足迹中的第一款商品。 | noise=EA-T | 4步
+  [weipinhui] Testcase 14: 删除购物车中的所有商品。 | noise=FO | 4步
+  [weipinhui] Testcase 14: 删除购物车中的所有商品。 | noise=ED | 3步
+  [weipinhui] Testcase 14: 删除购物车中的所有商品。 | noise=EO | 4步
+  [weipinhui] Testcase 15: 在首页进入“今日大牌”的第二个推荐的大牌，并进入浮窗直播间查看直播规则。 | noise=FO | 5步
+  [weipinhui] Testcase 15: 在首页进入“今日大牌”的第二个推荐的大牌，并进入浮窗直播间查看直播规则。 | noise=EA-T | 5步
+  [weipinhui] Testcase 15: 在首页进入“今日大牌”的第二个推荐的大牌，并进入浮窗直播间查看直播规则。 | noise=ED | 4步
+  [wangyiyun] Testcase 2: 查看当前播放歌曲的评论部分，按最新排序，并点赞第一条评论。 | noise=FO | 5步
+  [wangyiyun] Testcase 4: 在首页“心动”频道收听歌曲，先收藏到歌单“我喜欢的音乐”，再轻触唱片查看歌词。 | noise=AC | 3步
+  [wangyiyun] Testcase 7: 在首页进入“听书”频道，在新品榜收听第一部作品的第十集。 | noise=EO | 6步
+  [wangyiyun] Testcase 7: 在首页进入“听书”频道，在新品榜收听第一部作品的第十集。 | noise=FO | 6步
+  [wangyiyun] Testcase 8: 在首页进入“听书”频道，选择男生小说中的玄幻大陆类别，订阅最近上架的第一部作品。 | noise=LS | 6步
+  [wangyiyun] Testcase 8: 在首页进入“听书”频道，选择男生小说中的玄幻大陆类别，订阅最近上架的第一部作品。 | noise=VE | 7步
+  [wangyiyun] Testcase 8: 在首页进入“听书”频道，选择男生小说中的玄幻大陆类别，订阅最近上架的第一部作品。 | noise=EA | 6步
+  [wangyiyun] Testcase 10: 从首页进入“音乐”频道，将甄选歌单中第一个歌单的第一首歌设置为铃声。 | noise=AC | 4步
+  [wangyiyun] Testcase 11: 查看欧美男歌手分类中的第一个热门歌手，查看他主页第一条视频。 | noise=ED | 5步
+  [wangyiyun] Testcase 12: 将最近听过的所有歌曲下载到本地。 | noise=AC | 4步
+  [wangyiyun] Testcase 12: 将最近听过的所有歌曲下载到本地。 | noise=EO | 6步
+  [wangyiyun] Testcase 14: 查看自己拥有的徽章数量，并且分享自己的徽章界面。 | noise=FO | 4步
+  [wangyiyun] Testcase 14: 查看自己拥有的徽章数量，并且分享自己的徽章界面。 | noise=ED | 3步
+  [bilibili] Testcase 4: 进入会员购，在所有分类中选择盲盒，查看新品中的第一个商品。 | noise=FO | 6步
+  [bilibili] Testcase 6: 查看热门板块的“音乐”排行榜，观看第一条视频，并点赞。 | noise=VE | 6步
+  [bilibili] Testcase 6: 查看热门板块的“音乐”排行榜，观看第一条视频，并点赞。 | noise=TC | 5步
+  [bilibili] Testcase 6: 查看热门板块的“音乐”排行榜，观看第一条视频，并点赞。 | noise=EO | 6步
+  [bilibili] Testcase 8: 在首页热门板块进入新车榜中的热门话题，查看第一条话题中的第一条视频，并分享到动态。 | noise=EA | 6步
+  [bilibili] Testcase 8: 在首页热门板块进入新车榜中的热门话题，查看第一条话题中的第一条视频，并分享到动态。 | noise=FO | 7步
+  [bilibili] Testcase 8: 在首页热门板块进入新车榜中的热门话题，查看第一条话题中的第一条视频，并分享到动态。 | noise=TC | 6步
+  [bilibili] Testcase 9: 在分区的快捷访问中编辑添加“游戏”、“人工智能”、“科技数码”三条分区，并保存。 | noise=EO | 7步
+  [bilibili] Testcase 9: 在分区的快捷访问中编辑添加“游戏”、“人工智能”、“科技数码”三条分区，并保存。 | noise=AC | 4步
+  [bilibili] Testcase 14: 在首页推荐页切换到影视模块，在短剧分类中查看短剧榜，并观看第一个短剧视频。 | noise=LS | 4步
+  [bilibili] Testcase 14: 在首页推荐页切换到影视模块，在短剧分类中查看短剧榜，并观看第一个短剧视频。 | noise=EA-T | 5步
+  [bilibili] Testcase 14: 在首页推荐页切换到影视模块，在短剧分类中查看短剧榜，并观看第一个短剧视频。 | noise=EO | 5步
+  [bilibili] Testcase 15: 在首页推荐页切换到动画模块，查看更多热门榜单，将国创榜的第一个视频添加喜欢。 | noise=LS | 4步
+  [bilibili] Testcase 15: 在首页推荐页切换到动画模块，查看更多热门榜单，将国创榜的第一个视频添加喜欢。 | noise=EA-T | 5步
+  [bilibili] Testcase 15: 在首页推荐页切换到动画模块，查看更多热门榜单，将国创榜的第一个视频添加喜欢。 | noise=TC | 4步
+  [douyu] Testcase 2: 切换到推荐页，进入第一个推荐的直播间，给主播送一个“办卡”礼物。 | noise=ED | 5步
+  [douyu] Testcase 3: 在底部切换娱乐玩法，进入户外直播栏目中第一个直播间，查看热议中第一条讨论。 | noise=FO | 6步
+  [douyu] Testcase 3: 在底部切换娱乐玩法，进入户外直播栏目中第一个直播间，查看热议中第一条讨论。 | noise=ED | 5步
+  [douyu] Testcase 7: 在所有分类中选择“穿越火线”，进入第一个带有“生化狂魔”标签的直播间。 | noise=LS | 3步
+  [douyu] Testcase 7: 在所有分类中选择“穿越火线”，进入第一个带有“生化狂魔”标签的直播间。 | noise=ED | 3步
+  [douyu] Testcase 8: 在动态中进入第二个陪玩店，查看陪玩价目表。 | noise=FO | 5步
+  [douyu] Testcase 9: 在赛事中查看“2026EWC 英雄联盟预选赛”赛事的全部回放，并回放4月14日17:00的比赛。 | noise=EA-T | 5步
+  [douyu] Testcase 9: 在赛事中查看“2026EWC 英雄联盟预选赛”赛事的全部回放，并回放4月14日17:00的比赛。 | noise=FO | 5步
+  [douyu] Testcase 10: 在所有分类中选择“穿越火线”，观看带有“职业选手”标签的第一条直播，屏蔽所有特效。 | noise=VA | 6步
+  [kugou] Testcase 2: 进入乐库专区中的酷狗商城分类，查看耳机中的第一款商品。 | noise=EO | 5步
+  [kugou] Testcase 3: 在首页推荐页中的“每日推荐”模块，查看历史推荐中4月21日的推荐歌单，先收藏歌单，再播放第一首歌。 | noise=VA | 5步
+  [kugou] Testcase 3: 在首页推荐页中的“每日推荐”模块，查看历史推荐中4月21日的推荐歌单，先收藏歌单，再播放第一首歌。 | noise=EA-T | 6步
+  [kugou] Testcase 3: 在首页推荐页中的“每日推荐”模块，查看历史推荐中4月21日的推荐歌单，先收藏歌单，再播放第一首歌。 | noise=ED | 5步
+  [kugou] Testcase 4: 在导航栏中切换“免费听”模块，点赞视频，再进入视频博主主页，关注博主。 | noise=EO | 5步
+  [kugou] Testcase 7: 在“K歌”中，查看“TOP500”榜单上的第一首歌，在歌曲的地区榜查看第一个歌手的主页。 | noise=ED | 5步
+  [kugou] Testcase 7: 在“K歌”中，查看“TOP500”榜单上的第一首歌，在歌曲的地区榜查看第一个歌手的主页。 | noise=EA-T | 6步
+  [kugou] Testcase 7: 在“K歌”中，查看“TOP500”榜单上的第一首歌，在歌曲的地区榜查看第一个歌手的主页。 | noise=TC | 5步
+  [kugou] Testcase 9: 在首页推荐页查看“歌手”模块，进入“周杰伦”主页，先关注歌手，再收听他第一个专辑中第一首歌曲。 | noise=EO | 7步
+  [kugou] Testcase 9: 在首页推荐页查看“歌手”模块，进入“周杰伦”主页，先关注歌手，再收听他第一个专辑中第一首歌曲。 | noise=LS | 6步
+  [kugou] Testcase 9: 在首页推荐页查看“歌手”模块，进入“周杰伦”主页，先关注歌手，再收听他第一个专辑中第一首歌曲。 | noise=VE | 7步
+  [kugou] Testcase 10: 在首页推荐页收听“专属好歌”中的第一首歌，点赞后查看评论中最新部分，点赞第一条评论。 | noise=EO | 6步
+  [kugou] Testcase 10: 在首页推荐页收听“专属好歌”中的第一首歌，点赞后查看评论中最新部分，点赞第一条评论。 | noise=TC | 5步
+  [kugou] Testcase 11: 切换到“乐库”，在所有分类中选择“国风国潮”专区，并收听歌单中第一个歌单。 | noise=EO | 6步
+  [kugou] Testcase 11: 切换到“乐库”，在所有分类中选择“国风国潮”专区，并收听歌单中第一个歌单。 | noise=LS | 5步
+  [kugou] Testcase 11: 切换到“乐库”，在所有分类中选择“国风国潮”专区，并收听歌单中第一个歌单。 | noise=EA-T | 6步
+  [kugou] Testcase 13: 进入“我的”中“全部”歌单，筛选收听时间为“7天内”的所有歌曲，并播放名为“爱人错过”的歌曲。 | noise=VA | 6步
+  [kugou] Testcase 13: 进入“我的”中“全部”歌单，筛选收听时间为“7天内”的所有歌曲，并播放名为“爱人错过”的歌曲。 | noise=AC | 5步
+  [rednote] Testcase 3: 在首页编辑频道，加入“游戏”频道，并查看该频道的第一条内容，最后点赞。 | noise=VA | 5步
+  [rednote] Testcase 3: 在首页编辑频道，加入“游戏”频道，并查看该频道的第一条内容，最后点赞。 | noise=EA-T | 6步
+  [rednote] Testcase 4: 进入“市集”模块，在“美妙商店”中查看第一个商品的评论部分，点赞第一条评论。 | noise=ED | 5步
+  [rednote] Testcase 4: 进入“市集”模块，在“美妙商店”中查看第一个商品的评论部分，点赞第一条评论。 | noise=EA-T | 6步
+  [rednote] Testcase 5: 进入“市集”模块，选择数码分类，查看智能手表的第一款商品，最后加入购物车。 | noise=LS | 5步
+  [rednote] Testcase 5: 进入“市集”模块，选择数码分类，查看智能手表的第一款商品，最后加入购物车。 | noise=VE | 6步
+  [rednote] Testcase 5: 进入“市集”模块，选择数码分类，查看智能手表的第一款商品，最后加入购物车。 | noise=FO | 6步
+  [rednote] Testcase 6: 在首页查看“同城”中查看第一条笔记内容，滑动查看地点信息，并收藏地点。 | noise=FO | 6步
+  [rednote] Testcase 6: 在首页查看“同城”中查看第一条笔记内容，滑动查看地点信息，并收藏地点。 | noise=LS | 6步
+  [rednote] Testcase 6: 在首页查看“同城”中查看第一条笔记内容，滑动查看地点信息，并收藏地点。 | noise=ED | 6步
+  [rednote] Testcase 9: 在首页发现页查看“直播”频道，查看第一个直播内容，给主播送一个“人气票”礼物，最后关注主播。 | noise=FO | 6步
+  [rednote] Testcase 9: 在首页发现页查看“直播”频道，查看第一个直播内容，给主播送一个“人气票”礼物，最后关注主播。 | noise=EA-T | 6步
+  [rednote] Testcase 10: 进入“市集”模块，在“穿搭”分类中查看第一个商品，查看所有款式，选择“月夜黑”再立即购买。 | noise=LS | 6步
+  [rednote] Testcase 10: 进入“市集”模块，在“穿搭”分类中查看第一个商品，查看所有款式，选择“月夜黑”再立即购买。 | noise=VA | 6步
+  [rednote] Testcase 10: 进入“市集”模块，在“穿搭”分类中查看第一个商品，查看所有款式，选择“月夜黑”再立即购买。 | noise=EA-T | 7步
+  [rednote] Testcase 14: 在主页推荐页侧边栏进入设置，先清空应用缓存，再关闭“新增关注”的互动通知消息。 | noise=TC | 6步
+  [rednote] Testcase 14: 在主页推荐页侧边栏进入设置，先清空应用缓存，再关闭“新增关注”的互动通知消息。 | noise=VA | 6步
+  [hupu] Testcase 8: 在首页推荐页进入“国际足球”频道，查看“AC米兰”的比赛内容，在“比赛预测”中查看“赛事命中率”的第一条内容。 | noise=EO | 6步
+  [hupu] Testcase 8: 在首页推荐页进入“国际足球”频道，查看“AC米兰”的比赛内容，在“比赛预测”中查看“赛事命中率”的第一条内容。 | noise=EA-T | 6步
+  [hupu] Testcase 9: 在设置中关闭赛事内容推荐的通知设置。 | noise=EO | 5步
+  [hupu] Testcase 9: 在设置中关闭赛事内容推荐的通知设置。 | noise=TC | 4步
+  [hupu] Testcase 11: 在“评分”专区查看评分榜中的“网红榜”的第一个人物内容，点亮第一条回复后分享到微信好友。 | noise=EO | 7步
+  [hupu] Testcase 11: 在“评分”专区查看评分榜中的“网红榜”的第一个人物内容，点亮第一条回复后分享到微信好友。 | noise=EA-T | 7步
+  [hupu] Testcase 11: 在“评分”专区查看评分榜中的“网红榜”的第一个人物内容，点亮第一条回复后分享到微信好友。 | noise=TC | 6步
+  [hupu] Testcase 14: 从首页推荐页进入“专区”模块，查看关注中第一条帖子，点亮最晚回复的第一条内容。 | noise=EO | 6步
+  [hupu] Testcase 14: 从首页推荐页进入“专区”模块，查看关注中第一条帖子，点亮最晚回复的第一条内容。 | noise=LS | 5步
+  [hupu] Testcase 14: 从首页推荐页进入“专区”模块，查看关注中第一条帖子，点亮最晚回复的第一条内容。 | noise=TC | 5步
+  [hupu] Testcase 15: 在我的应用中进入创作者中心，查看数据中心。 | noise=VE | 4步
+  [hupu] Testcase 15: 在我的应用中进入创作者中心，查看数据中心。 | noise=EO | 4步
+  [hupu] Testcase 15: 在我的应用中进入创作者中心，查看数据中心。 | noise=TC | 3步
+======================================================================
